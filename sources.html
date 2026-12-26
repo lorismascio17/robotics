@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Loris Masciopinto">
+  <meta name="description" content="Recordings, revision links, practice diagrams, illustration credits and licences for the three studies.">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Sources and credits for robotics data review">
+  <meta property="og:description" content="Recordings, revision links, practice diagrams, illustration credits and licences for the three studies.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://lorismascio17.github.io/robotics/sources.html">
+  <meta property="og:url" content="https://lorismascio17.github.io/robotics/sources.html">
+  <meta property="og:image" content="https://lorismascio17.github.io/robotics/assets/so101.webp">
+  <meta property="og:image:alt" content="Technical illustration of an SO-101 robot arm">
+  <title>Sources and credits for robotics data review</title>
+  <link rel="icon" type="image/svg+xml" href="assets/grip.svg">
+  <link rel="preload" href="type/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body class="page-sources">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a class="identity" href="index.html"><img src="assets/grip.svg" width="30" height="30" alt="">Loris Masciopinto</a>
+    <nav aria-label="Main"><a href="index.html#studies">Studies</a><a href="index.html#method">Method</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="main">
+    <article class="wrap credits">
+      <header class="study-head">
+        <p class="kicker"><a href="index.html">Robotics data review</a></p>
+        <h1>Sources and credits</h1>
+        <p class="dek">The links below identify the versions used in each study. The review decisions and diagrams are my own.</p>
+      </header>
+      <section class="duplex" id="footage">
+        <h2>Robot footage</h2>
+        <div class="reading">
+          <p>ravediamond, <a href="https://huggingface.co/datasets/ravediamond/so101-bowls-policy-rollouts/tree/e74822a9cb6d727fc4d58897809a2e0e5b3c3238">SO-101 bowls policy rollouts</a>, episodes 42, 40 and 21. The <a href="https://huggingface.co/datasets/ravediamond/so101-bowls-policy-rollouts/blob/e74822a9cb6d727fc4d58897809a2e0e5b3c3238/meta/rollout_labels.csv">operator’s labels</a> were available before I selected the trials.</p>
+          <p>I paired the fixed and wrist camera views by episode frame index at 30 frames per second, encoded them side by side for the web and extracted stills. The recordings have no audio. I added the frame references and interpretations. The stills and video are credited to ravediamond under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a>.</p>
+          <p>The study describes the visible motion. It does not measure grip force, hardware synchronisation or success on new trials.</p>
+        </div>
+      </section>
+      <section class="duplex" id="releases">
+        <h2>Episode metadata</h2>
+        <div class="reading">
+          <p>Three public Xense datasets in <a href="https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3">LeRobot v3.0</a> format. I compared the episode tables in each pair of revisions. The repositories identify the data as licensed under <a href="docs/Apache-2.0.txt">Apache 2.0</a>.</p>
+          <table><caption>Pinned Xense releases</caption><thead><tr><th scope="col">Dataset</th><th scope="col">First index</th><th scope="col">Second index</th></tr></thead><tbody>
+            <tr><th scope="row">New Balance insoles</th><td><a href="https://huggingface.co/datasets/Xense/newbalance_shoe_insole_retrieval_and_packing_0604/tree/94f2928ed34e6761ccca203c97b2ed955ce7eda2/meta/episodes" aria-label="Earlier release, New Balance insoles">Earlier</a></td><td><a href="https://huggingface.co/datasets/Xense/newbalance_shoe_insole_retrieval_and_packing_0604/tree/1382d0772f097db44448aff1735d31faf984a639/meta/episodes" aria-label="Corrected release, New Balance insoles">Corrected</a></td></tr>
+<tr><th scope="row">Cube sorting</th><td><a href="https://huggingface.co/datasets/Xense/cube-color-sorting-0821/tree/a58b219effa17fb6fe2c9953f7069c6c46e32d99/meta/episodes" aria-label="Earlier release, Cube sorting">Earlier</a></td><td><a href="https://huggingface.co/datasets/Xense/cube-color-sorting-0821/tree/db1d031d1e5e86538142e56653e98610209c2b14/meta/episodes" aria-label="Corrected release, Cube sorting">Corrected</a></td></tr>
+<tr><th scope="row">Huili insoles</th><td><a href="https://huggingface.co/datasets/Xense/huili_shoe_insole_retrieval_and_packing_0528/tree/cc03fc78c3907c033c85c902b01e23ef2bfa65ac/meta/episodes" aria-label="Earlier release, Huili insoles">Earlier</a></td><td><a href="https://huggingface.co/datasets/Xense/huili_shoe_insole_retrieval_and_packing_0528/tree/a01078935c3e5f88dc5780410da8529c0b0cd524/meta/episodes" aria-label="Corrected release, Huili insoles">Corrected</a></td></tr>
+
+          </tbody></table>
+          <p><a href="https://huggingface.co/datasets/Xense/newbalance_shoe_insole_retrieval_and_packing_0604/discussions/2">The publisher’s discussion</a> prompted the comparison. The issue had already been corrected. I report aggregate results. The short CSV example uses invented rows and contains no publisher files.</p>
+        </div>
+      </section>
+      <section class="duplex" id="practice">
+        <h2>Direction exercise</h2>
+        <div class="reading">
+          <p>I constructed the tray diagrams from geometric coordinates. The four public exercises are separate from the 64 scenes used in the scoring example. The larger set also appears in practice material, so it is unsuitable as an unseen test.</p>
+          <p>In both questions the origin stays at the tray centre. The robot’s heading changes the names of the directions. No camera calibration or real-world depth estimate is involved.</p>
+        </div>
+      </section>
+      <section class="duplex" id="illustration">
+        <h2>SO-101 illustration</h2>
+        <div class="reading">
+          <p>The cover is an orthographic drawing based on <a href="https://github.com/google-deepmind/mujoco_menagerie/tree/3abca2e302625cec9429c49806121ea2855cef81/robotstudio_so101">The Robot Studio SO101 description in MuJoCo Menagerie</a> and the <a href="https://github.com/TheRobotStudio/SO-ARM100/tree/main/Simulation/SO101">original SO-101 design</a>. The source geometry is available under the <a href="docs/Apache-2.0.txt">Apache License 2.0</a>.</p>
+          <p>I posed the joints for this illustration, projected the visible surfaces and added monochrome outlines and halftone shading. The pose is illustrative and does not reconstruct a recorded trial.</p>
+        </div>
+      </section>
+      <section class="duplex" id="type">
+        <h2>Type and privacy</h2>
+        <div class="reading">
+          <p>Source Serif 4 and Source Sans 3 are served with the site under the SIL Open Font License. See the <a href="type/sourceserif4-OFL.txt">Source Serif licence</a> and the <a href="type/sourcesans3-OFL.txt">Source Sans licence</a>.</p>
+          <p>The exercises run in your browser. The page sends no answers to a server and uses no analytics or third-party players. Email links open your own mail application. External references lead to the publishers’ websites.</p>
+        </div>
+      </section>
+    </article>
+
+  </main>
+  
+  <footer id="contact"><div class="wrap">
+      <div class="contact-grid"><h2>Contact</h2><div>
+      <a class="email" href="mailto:lorismascio17@gmail.com">lorismascio17@gmail.com</a>
+      <p>A short description of the task and the decision you need is enough to start. Please leave out recordings, private data and attachments.</p>
+      </div></div>
+      <div class="colophon"><span>Loris Masciopinto, Italy</span><nav aria-label="Footer"><a href="sources.html">Sources and credits</a><a href="#top">Back to top</a></nav></div>
+    </div></footer>
+</body>
+</html>

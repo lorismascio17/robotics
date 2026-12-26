@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<title>Which ID refers to the same segment?</title>
+<desc>The discarded row under 11 matches the recording reference under 12. It does not match the retained row for 11.</desc>
+<rect width="600" height="400" fill="#f3f2ef"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#252522" font-size="21" text-anchor="middle">
+<text x="114" y="61">Earlier</text><text x="486" y="61">Retained</text>
+</g>
+<g stroke="#b3b1ab" fill="none" stroke-width="1.6">
+<path d="M62 78H166M434 78H538M154 126H446M154 274H446"/>
+<path stroke-dasharray="4 7" d="M154 200H446"/>
+</g>
+<g fill="#282824" font-family="Georgia,serif" font-size="43" text-anchor="middle">
+<text x="114" y="140">10</text><text x="114" y="214">11</text><text x="114" y="288">12</text>
+<text x="486" y="140">10</text><text x="486" y="214" fill="#6c6a65">11</text><text x="486" y="288">12</text>
+</g>
+<g fill="#1c1c19">
+<path d="M154 200C300 200 300 274 446 274" stroke="#1c1c19" stroke-width="4" fill="none"/>
+<circle cx="154" cy="200" r="6"/><circle cx="446" cy="274" r="6"/>
+<text x="300" y="354" font-size="21" text-anchor="middle" font-family="Helvetica,Arial,sans-serif">Frames 180–269</text></g>
+</svg>
